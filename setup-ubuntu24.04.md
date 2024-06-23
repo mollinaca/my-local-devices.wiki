@@ -46,6 +46,8 @@ $ curl https://github.com/mollinaca.key >authorized_keys
 ```
  -> Confirm that SSH login is possible from another my local device.
 
+## modify sshd_config
+
 * switch back to root
 
 ```console
@@ -54,6 +56,12 @@ $ curl https://github.com/mollinaca.key >authorized_keys
 * PermitRootLogin no
 * PasswordAuthentication no
 ===
+```
+
+## delete ubuntu user
+
+```console
+# deluser --remove-home ubuntu
 ```
 
 ---
