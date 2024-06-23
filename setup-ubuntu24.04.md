@@ -21,7 +21,7 @@ raspb (my local raspberrypi4 device)
 ## set hostname
 
 ```console
-# hostnamectl raspb
+# hostnamectl set-hostname raspb
 ```
 
 ## set timezone
