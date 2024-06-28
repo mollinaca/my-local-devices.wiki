@@ -66,6 +66,31 @@ $ curl https://github.com/mollinaca.key >authorized_keys
 
 ---
 
+## setup static ip address for LAN
+
+```console
+# vi /etc/netplan/99-raspb-eth0.yaml
+---
+network:
+  version: 2
+  ethernets:
+    eth0:
+      dhcp4: no
+      addresses:
+        - 192.168.100.201/24
+      routes:
+        - to: 0.0.0.0/0
+          via: 192.168.100.1
+      nameservers:
+        addresses:
+          - 8.8.8.8
+          - 8.8.4.4
+---
+# chmod 600 /etc/netplan/99-raspb-eth0.yaml
+# mv /etc/netplan/50-cloud-init.yaml /etc/netplan/50-cloud-init.yaml.bak
+# netplan apply
+```
+
 Subsequent operations will be executed using Ansible.
 
 
