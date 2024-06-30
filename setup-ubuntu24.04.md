@@ -33,8 +33,7 @@ raspb (my local raspberrypi4 device)
 ## create general user
 
 ```console
-# addgroup sho
-# adduser -m -s /bin/bash -G sho sho
+# adduser --home /home/sho --shell /bin/bash sho
 # passwd sho
  -> input password
 # su - sho
@@ -42,7 +41,7 @@ raspb (my local raspberrypi4 device)
 
 ```console
 $ mkdir .ssh
-$ curl https://github.com/mollinaca.key >authorized_keys
+$ curl https://github.com/mollinaca.keys >authorized_keys
 ```
  -> Confirm that SSH login is possible from another my local device.
 
