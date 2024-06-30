@@ -40,8 +40,9 @@ raspb (my local raspberrypi4 device)
 ```
 
 ```console
-$ mkdir .ssh
+$ mkdir .ssh && cd .ssh
 $ curl https://github.com/mollinaca.keys >authorized_keys
+$ chmod 600 authorized_keys
 ```
  -> Confirm that SSH login is possible from another my local device.
 
