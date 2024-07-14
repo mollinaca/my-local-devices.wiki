@@ -28,7 +28,8 @@
 * VirtualBox に windows のフォルダを共有フォルダとして設定する  
  → 上同。割愛。今回は `/mnt/SharedFolder` としてマウント  
 
-* ubuntu に ifuse をインストールする
+* ubuntu に ifuse をインストールする  
+ref: https://github.com/libimobiledevice/ifuse  
 ```
 # apt-get install ifuse
 ```
