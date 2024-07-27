@@ -30,6 +30,12 @@ raspb (my local raspberrypi4 device)
 # timedatectl set-timezone Asia/Tokyo
 ```
 
+## change visudo editor
+```
+update-alternatives --config editor
+ -> vim.basic
+```
+
 ## create general user
 
 ```console
