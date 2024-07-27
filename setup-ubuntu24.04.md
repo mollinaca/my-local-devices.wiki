@@ -52,9 +52,17 @@ $ chmod 600 authorized_keys
 ```
  -> Confirm that SSH login is possible from another my local device.
 
-## modify sshd_config
-
 * switch back to root
+
+## add sudo permission to general user
+```
+# visudo
+===
+sho ALL=(ALL) NOPASSWD:ALL
+===
+```
+
+## modify sshd_config
 
 ```console
 # vi /etc/ssh/sshd_config
