@@ -108,3 +108,23 @@ network:
 Subsequent operations will be executed using Ansible.
 
 
+## mount additinal disk
+
+```
+# fdisk -l
+ => /dev/sda2  32768 2000406527 2000373760 953.9G Microsoft basic data
+
+# mkfs.ext4 /dev/sda2
+# mkdir -p /mnt/ssd1
+# mount /dev/sda2 /mnt/ssd1
+# blkid
+ => check /dev/sda2 UUID
+# vi /etc/fstab
+====
+UUID=＜UUID＞       /mnt/ssd1       ext4    defaults        0       2
+====
+# mount -a
+ -> no error
+```
+
+
